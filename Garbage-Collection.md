@@ -23,6 +23,10 @@ Switch	Description
 -XX:PermSize	Sets the starting size of the Permanent Generation.  
 -XX:MaxPermSize	Sets the maximum size of the Permanent Generation  
 
+
+### What is inside PermGem ?  
+https://blogs.oracle.com/jonthecollector/presenting-the-permanent-generation
+
 Really Good - https://www.oracle.com/webfolder/technetwork/tutorials/obe/java/gc01/index.html  
 https://docs.oracle.com/javase/8/docs/technotes/guides/vm/gctuning/index.html
 
