@@ -16,12 +16,12 @@ The number of database queries that can be completed in an hour.
 High pause times are acceptable for applications that focus on throughput. Since high throughput applications focus on benchmarks over longer periods of time, quick response time is not a consideration
 
 
-Switch	Description
--Xms	Sets the initial heap size for when the JVM starts.
--Xmx	Sets the maximum heap size.
--Xmn	Sets the size of the Young Generation.
--XX:PermSize	Sets the starting size of the Permanent Generation.
--XX:MaxPermSize	Sets the maximum size of the Permanent Generation
+Switch	Description  
+-Xms	Sets the initial heap size for when the JVM starts.  
+-Xmx	Sets the maximum heap size.  
+-Xmn	Sets the size of the Young Generation.  
+-XX:PermSize	Sets the starting size of the Permanent Generation.  
+-XX:MaxPermSize	Sets the maximum size of the Permanent Generation  
 
 Really Good - https://www.oracle.com/webfolder/technetwork/tutorials/obe/java/gc01/index.html  
 https://docs.oracle.com/javase/8/docs/technotes/guides/vm/gctuning/index.html
