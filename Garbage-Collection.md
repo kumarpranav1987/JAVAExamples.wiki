@@ -1,5 +1,5 @@
-Typically, when tuning a Java application, the focus is on one of two main goals: responsiveness or throughput. We will refer back to these concepts as the tutorial progresses.
-Responsiveness
+Typically, when tuning a Java application, the focus is on one of two main goals: responsiveness or throughput. We will refer back to these concepts as the tutorial progresses.  
+### Responsiveness
 Responsiveness refers to how quickly an application or system responds with a requested piece of data. Examples include:
 
 How quickly a desktop UI responds to an event
@@ -7,7 +7,7 @@ How fast a website returns a page
 How fast a database query is returned
 For applications that focus on responsiveness, large pause times are not acceptable. The focus is on responding in short periods of time.
 
-Throughput
+### Throughput
 Throughput focuses on maximizing the amount of work by an application in a specific period of time. Examples of how throughput might be measured include:
 
 The number of transactions completed in a given time.
