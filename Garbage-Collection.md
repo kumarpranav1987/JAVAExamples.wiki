@@ -28,6 +28,7 @@ Switch	Description
 https://blogs.oracle.com/jonthecollector/presenting-the-permanent-generation
 
 Really Good - https://www.oracle.com/webfolder/technetwork/tutorials/obe/java/gc01/index.html   
+### Awesome : https://blogs.msdn.microsoft.com/abhinaba/2009/01/25/back-to-basic-series-on-dynamic-memory-management/
 ### G1 GC - https://www.oracle.com/technetwork/tutorials/tutorials-1876574.html  
 https://docs.oracle.com/javase/8/docs/technotes/guides/vm/gctuning/index.html
 
